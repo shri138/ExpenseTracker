@@ -19,7 +19,7 @@ namespace ExpenseTrackerApi.Services
             {
                 throw new ArgumentException("Title is required.");
             }
-
+            
             if (request.Amount <= 0)
             {
                 throw new ArgumentException("Amount must be greater than zero.");
